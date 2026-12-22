@@ -10,7 +10,7 @@ Type “vase” and then “cup”. What if the request for “vase” finishes 
 
 | Project | What to look at |
 | --- | --- |
-| [EverShop product search](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA) | [52 test cases](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/cases.md) with expected results, observations and a record of what couldn't be tested. |
+| [EverShop manual testing](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA) | [Excel report](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/reports/EverShop-Manual-Testing.xlsx) and [52 test cases](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/cases.md) with expected results, observations and a record of what couldn't be tested. |
 | [Cart API and SQL checks](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/tree/main/cart) | A local exercise that compares HTTP responses with the quantities and totals saved in SQLite. |
 | [Kahoot! Android testing](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing) | [Six manual cases](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing/blob/main/docs/manual-checks.md) and Appium scripts for login and logout in Java. |
 | [6PM web testing](https://github.com/sammostafijurr/selenium_webTesing_6PM_java) | Search, registration and sign-in flows using Selenium WebDriver and Java. |
