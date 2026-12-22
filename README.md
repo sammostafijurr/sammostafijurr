@@ -1,6 +1,6 @@
 # S.A.M Mostafijur Rhaman
 
-I'm a Software Quality Assurance (SQA) Engineer based in Dhaka. From 2022 to 2025, I tested web and mobile apps for freelance clients. I start with manual testing and automate the checks I need to repeat.
+I'm a Software Quality Assurance (SQA) Engineer based in Dhaka. From 2022 to 2025, I tested web and mobile apps for freelance clients. I work across manual testing and test automation, designing test cases, investigating defects and building repeatable checks with Selenium, Appium and REST Assured.
 
 ## A search bug worth a look
 
