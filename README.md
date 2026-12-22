@@ -1,15 +1,18 @@
 # S.A.M Mostafijur Rhaman
 
-I'm a Software Quality Assurance (SQA) Engineer. I start with manual testing, especially around sign-in, search and checkout. When I report a defect, I include the steps to reproduce it, what I expected and what actually happened.
+I'm a Software Quality Assurance (SQA) Engineer based in Dhaka. From 2022 to 2025, I tested web and mobile apps for freelance clients. I start with manual testing and automate the checks I need to repeat.
 
-From 2022 to 2025, I tested web and mobile applications for freelance clients. I also write automated checks for flows that need frequent retesting.
+## A search bug worth a look
+
+Type “vase” and then “cup”. What if the request for “vase” finishes last? In an isolated check of EverShop's search logic, the suggestions switched back to vases even though the field still said “cup”. [Here's the sequence and how to reproduce it](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/findings.md). It still needs confirmation in a live browser.
 
 ## Selected QA work
 
 | Project | What to look at |
 | --- | --- |
-| [Android authentication checklist](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing/blob/main/docs/manual-checks.md) | Six proposed manual cases covering login, validation, session state after logout and network recovery. |
-| [Kahoot! Android testing](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing) | Login and logout scripts with reusable screen objects in Java, Appium and TestNG. |
+| [EverShop product search](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA) | [52 test cases](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/cases.md) with expected results, observations and a record of what couldn't be tested. |
+| [Cart API and SQL checks](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/tree/main/cart) | A local exercise that compares HTTP responses with the quantities and totals saved in SQLite. |
+| [Kahoot! Android testing](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing) | [Six manual cases](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing/blob/main/docs/manual-checks.md) and Appium scripts for login and logout in Java. |
 | [6PM web testing](https://github.com/sammostafijurr/selenium_webTesing_6PM_java) | Search, registration and sign-in flows using Selenium WebDriver and Java. |
 | [AlAdhan API testing](https://github.com/sammostafijurr/RestAssured_AladhanAPi_Test) | REST Assured checks for calendar and prayer time endpoints. |
 
