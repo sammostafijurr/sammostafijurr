@@ -1,19 +1,23 @@
 # S.A.M Mostafijur Rhaman
 
-I'm a Software Quality Assurance (SQA) Engineer based in Dhaka. From 2022 to 2025, I tested web and mobile apps for freelance clients. I work across manual testing and test automation, designing test cases, investigating defects and building repeatable checks with Selenium, Appium and REST Assured.
+I'm an SQA engineer in Dhaka. I work on manual testing and test automation for web apps, Android and APIs. From 2022 to 2025, I tested web and mobile apps for more than 10 freelance clients.
 
-## A search bug worth a look
+I like to follow a user action all the way through the system. If a store rejects a change to a shopping cart, I want to know what the customer sees, what the API returns and whether the database still holds the right quantity.
 
-Type “vase” and then “cup”. What if the request for “vase” finishes last? In an isolated check of EverShop's search logic, the suggestions switched back to vases even though the field still said “cup”. [Here's the sequence and how to reproduce it](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/findings.md). It still needs confirmation in a live browser.
+## Two examples from my portfolio
 
-## Selected QA work
+**[Shopping cart API · Python and SQLite](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/tree/main/cart)**  
+The cart held three items, the last three in stock. A request for four returned HTTP 409. I checked the stored cart too. It still held three items and the total was unchanged at $37.50. [See all 17 checks and their results](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/evidence/cart.txt).
 
-| Project | What to look at |
+**[EverShop product search · Manual testing](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA)**  
+A shopper types “vase” and then “cup”. In an isolated test, the first response arrived last and replaced the cup suggestions with vases. The [issue report](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/findings.md) shows how to reproduce it and what still needs checking in a browser. The [Excel workbook](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/reports/EverShop-Manual-Testing.xlsx) tracks all 52 cases.
+
+## More testing work
+
+| Project | What I tested |
 | --- | --- |
-| [EverShop manual testing](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA) | [Excel report](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/reports/EverShop-Manual-Testing.xlsx) and [52 test cases](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/cases.md) with expected results, observations and a record of what couldn't be tested. |
-| [Cart API and SQL checks](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/tree/main/cart) | A local exercise that compares HTTP responses with the quantities and totals saved in SQLite. |
-| [Kahoot! Android testing](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing) | [Six manual cases](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing/blob/main/docs/manual-checks.md) and Appium scripts for login and logout in Java. |
-| [6PM web testing](https://github.com/sammostafijurr/selenium_webTesing_6PM_java) | Search, registration and sign-in flows using Selenium WebDriver and Java. |
-| [AlAdhan API testing](https://github.com/sammostafijurr/RestAssured_AladhanAPi_Test) | REST Assured checks for calendar and prayer time endpoints. |
+| [Kahoot! on Android](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing) | Login and logout with Appium, Java and TestNG. [Six manual cases](https://github.com/sammostafijurr/Kahoot-Appium-Android-Testing/blob/main/docs/manual-checks.md) cover invalid credentials, offline recovery and access after logout. |
+| [6PM storefront](https://github.com/sammostafijurr/selenium_webTesing_6PM_java) | Search, account forms and navigation with Selenium WebDriver. Page objects keep the browser actions separate from the TestNG scenarios. |
+| [AlAdhan API](https://github.com/sammostafijurr/RestAssured_AladhanAPi_Test) | HTTP status checks for calendar and prayer time requests using Java and REST Assured. |
 
-[Connect on LinkedIn](https://www.linkedin.com/in/s-a-m-mostafijur-rhaman-43652b227/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/s-a-m-mostafijur-rhaman-43652b227/)
