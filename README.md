@@ -1,6 +1,6 @@
 # S.A.M Mostafijur Rhaman
 
-I'm an SQA engineer in Dhaka. I write automated tests and test web apps, Android apps and APIs by hand. From 2022 to 2025, I tested web and mobile apps for 10+ freelance clients.
+I work in software quality assurance, combining manual testing and automation across web, Android and APIs. From 2022 to 2025, I tested web and mobile apps for 10+ freelance clients.
 
 I like to follow a user action all the way through the system. If a store rejects a change to a shopping cart, I want to know what the customer sees, what the API returns and whether the database still holds the right quantity.
 
