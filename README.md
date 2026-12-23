@@ -1,16 +1,16 @@
 # S.A.M Mostafijur Rhaman
 
-I work in software quality assurance, combining manual testing and automation across web, Android and APIs. From 2022 to 2025, I tested web and mobile apps for 10+ freelance clients.
+I’m an SQA engineer. I test web apps, Android apps and APIs through manual testing and automation. From 2022 to 2025, I tested web and mobile apps for 10+ freelance clients.
 
-I like to follow a user action all the way through the system. If a store rejects a change to a shopping cart, I want to know what the customer sees, what the API returns and whether the database still holds the right quantity.
+When a checkout step fails, I look at what the shopper sees, what the API returns and what actually changed in the database.
 
-## Two examples from my portfolio
+## Two examples of how I test
 
 **[Shopping cart API · Python and SQLite](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/tree/main/cart)**  
-The cart held three items, the last three in stock. A request for four returned HTTP 409. The SQL check showed that the cart still held three items at a total of $37.50. [See all 17 checks and their results](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/evidence/cart.txt).
+I built a local test around a cart holding the last three items in stock. When I changed the quantity to four, the API returned HTTP 409. I queried SQLite to confirm the quantity stayed at three and the total stayed at $37.50. [See all 17 checks and their results](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/evidence/cart.txt).
 
 **[EverShop product search · Manual testing](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA)**  
-A shopper types “vase” and then “cup”. In an isolated test, the first response arrived last and replaced the cup suggestions with vases. The [issue report](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/findings.md) shows how to reproduce it and what still needs checking in a browser. The [Excel workbook](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/reports/EverShop-Manual-Testing.xlsx) tracks all 52 cases.
+I tested what happens when a shopper searches for “vase” and quickly switches to “cup”. In an isolated test, the slower “vase” response overwrote the newer suggestions. I still need to confirm this in a live browser. The [issue report](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/docs/findings.md) includes the steps to reproduce the result. The [Excel workbook](https://github.com/sammostafijurr/EverShop-Search-and-Cart-QA/blob/main/reports/EverShop-Manual-Testing.xlsx) tracks all 52 cases.
 
 ## More testing work
 
